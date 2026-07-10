@@ -1,0 +1,1 @@
+Build a full landing page that includes: a fixed header, a hero section, a product grid (6 products), statistics, work steps, a request for a quote form with JavaScript validation, and a footer.

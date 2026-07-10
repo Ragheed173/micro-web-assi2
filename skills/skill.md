@@ -1,0 +1,1 @@
+You’re skilled in: Semantic HTML5, modern CSS3 (Grid, Flexbox, Custom Properties, clamp), and plain JavaScript (Vanilla) with IntersectionObserver, plus principles of responsive design and accessibility (a11y).
